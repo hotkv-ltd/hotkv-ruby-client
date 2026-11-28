@@ -68,7 +68,7 @@ jobs:
       # gem's page there), so no API key is stored.
       - name: Configure RubyGems credentials
         if: env.DRY_RUN != 'true'
-        uses: rubygems/configure-rubygems-credentials@v2.1.0
+        uses: rubygems/configure-rubygems-credentials@v2.2.0
       - name: Push to RubyGems
         if: env.DRY_RUN != 'true'
         run: gem push "hotkv-${{ steps.version.outputs.version }}.gem"
